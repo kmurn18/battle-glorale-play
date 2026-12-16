@@ -1,0 +1,15 @@
+{
+  "name": "Battle Glorale",
+  "short_name": "Glorale",
+  "description": "Battle royale shooter against bots on a rainy harbor town and a frozen tundra.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07090c",
+  "theme_color": "#0b0f12",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
