@@ -1,7 +1,7 @@
 {
   "name": "Battle Glorale",
   "short_name": "Glorale",
-  "description": "Battle royale shooter against bots on a rainy harbor town, open grassland round a prison, and a frozen tundra.",
+  "description": "Battle royale shooter, alone or with friends online, on a rainy harbor town, open grassland round a prison, and a frozen tundra.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
